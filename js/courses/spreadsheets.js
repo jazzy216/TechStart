@@ -9,7 +9,7 @@ TS.course({id:'spreadsheets',title:'Spreadsheet Basics',color:'green',mins:35,
  {t:'Rows, columns, and cells',h:`
   <p>The grid is made of <strong>columns</strong> that run up and down, labeled with letters (A, B, C…), and <strong>rows</strong> that run side to side, labeled with numbers (1, 2, 3…).</p>
   <p>Each box is a <strong>cell</strong>. A cell's name is its column letter followed by its row number, like a seat at a ballgame: <code>B3</code> is column B, row 3. The cell you've clicked on has a thick border; that's the <strong>active cell</strong>.</p>
-  <div class="table-scroll"><table class="sheet" aria-label="Example grid"><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+  <div class="table-scroll"><table class="sheet" aria-label="Example grid"><thead><tr><th><span class="vh">Row</span></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
    <tr><th>1</th><td class="out" style="background:transparent;color:var(--ink)">Item</td><td class="out" style="background:transparent;color:var(--ink)">Cost</td><td></td></tr>
    <tr><th>2</th><td class="out" style="background:transparent;color:var(--ink)">Rent</td><td class="out" style="background:transparent;color:var(--ink)">850</td><td></td></tr>
    <tr><th>3</th><td class="out" style="background:transparent;color:var(--ink)">Electric</td><td class="sel out" style="background:transparent;color:var(--ink)">142</td><td></td></tr>

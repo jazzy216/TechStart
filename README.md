@@ -14,11 +14,17 @@ A free, plain-English computer class for our community, laid out as a road trip 
 
 ## Run it
 
-It is a plain static site with no build step. Any static host can serve this folder. To try it locally:
+To work on it, serve the folder as is. No packages to install:
 
     python3 -m http.server 8000
 
-Then open http://localhost:8000
+To build what Vercel publishes:
+
+    npm run build
+
+That writes `dist/`: one real page per address, each with its own title, description, sharing tags and readable text, plus `sitemap.xml`. The build stops with a message if a title is too long or a file is missing.
+
+If the site moves to a new domain, change it in `js/meta.js` and `public/robots.txt`.
 
 ## Where things are
 
@@ -33,6 +39,9 @@ Then open http://localhost:8000
 | `js/activities.js` | How each kind of activity works |
 | `js/core.js` | Course order, city facts, miles, ranks, patches, saved progress |
 | `js/app.js` | Pages and navigation |
+| `js/meta.js` | Web address, title and description for every page |
+| `scripts/build.mjs` | The build |
+| `public/` | Icons, web app manifest and robots.txt |
 
 ## Adding lessons
 
