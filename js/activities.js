@@ -186,7 +186,7 @@ A.video=(box,s,done)=>{
 /* ---------- sign-up form ---------- */
 A.form=(box,s,done)=>{
   box.innerHTML=`<form class="mailform" novalidate><label class="fld">Full name *<input id="f-name" type="text" autocomplete="off"></label><label class="fld">Email *<input id="f-email" type="text" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false"><small>Make one up, like ray@example.com</small></label>
-   <label class="fld">County *<select id="f-county"><option value="">Choose one</option>${['Bedford','Coffee','Davidson','Montgomery','Rutherford','Williamson','Another county'].map(c=>`<option>${c}</option>`).join('')}</select></label>
+   <label class="fld">County *<select id="f-county"><option value="">Choose one</option>${['Cheatham','Davidson','Dickson','Montgomery','Robertson','Williamson','Another county'].map(c=>`<option>${c}</option>`).join('')}</select></label>
    <fieldset><legend>How should we reach you? * (pick one)</legend><label><input type="radio" name="f-way" id="f-w1" value="e"> Email</label><label><input type="radio" name="f-way" id="f-w2" value="p"> Phone</label></fieldset>
    <label class="chk"><input type="checkbox" id="f-offers" checked> Send me offers from 38 partner companies</label><label class="chk"><input type="checkbox" id="f-rules"> I have read the library rules *</label>
    <button class="btn primary">Sign up</button></form>${NOTE}`;
@@ -217,7 +217,7 @@ A.call=(box,s,done)=>{
 /* ---------- find the cell ---------- */
 A.cells=(box,s,done)=>{
   const Q=[['Click cell B3','B3'],['Click cell D1','D1'],['Click cell A5','A5'],['Click the letter at the top of column C','C'],['Click the number beside row 4','4'],['Click the last cell in the range B2:B5','B5']];let i=0;
-  box.innerHTML=`<p class="ask"></p><div class="table-scroll"><table class="sheet grid"><thead><tr><th></th>${'ABCD'.split('').map(c=>`<th><button data-c="${c}">${c}</button></th>`).join('')}</tr></thead><tbody>${[1,2,3,4,5].map(r=>`<tr><th><button data-c="${r}">${r}</button></th>${'ABCD'.split('').map(c=>`<td><button data-c="${c}${r}" aria-label="Cell ${c}${r}"></button></td>`).join('')}</tr>`).join('')}</tbody></table></div>${NOTE}`;
+  box.innerHTML=`<p class="ask"></p><div class="table-scroll"><table class="sheet grid"><thead><tr><th><span class="vh">Row</span></th>${'ABCD'.split('').map(c=>`<th><button data-c="${c}">${c}</button></th>`).join('')}</tr></thead><tbody>${[1,2,3,4,5].map(r=>`<tr><th><button data-c="${r}">${r}</button></th>${'ABCD'.split('').map(c=>`<td><button data-c="${c}${r}" aria-label="Cell ${c}${r}"></button></td>`).join('')}</tr>`).join('')}</tbody></table></div>${NOTE}`;
   const ask=()=>{$(box,'.ask').textContent=`${Q[i][0]} (${i+1} of ${Q.length})`};ask();
   $$(box,'[data-c]').forEach(b=>b.onclick=()=>{$$(box,'.hit').forEach(x=>x.classList.remove('hit'));
     if(b.dataset.c===Q[i][1]){b.classList.add('hit');if(++i<Q.length){ask();say(box,'ok','That’s it.')}else done('Letter first, then number. You’ve got it.')}
@@ -250,7 +250,7 @@ A.sheet=(box,s,done)=>{
   const ideas=free?['=SUM(B2:B6)','=AVERAGE(B2:B6)','=MAX(B2:B6)','=B2*12']:[];
   box.innerHTML=`<div class="fbar"><label for="fx" class="cellname">${sel}</label><input id="fx" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a formula, starting with ="><button class="btn primary" id="fxgo">Enter</button></div>
     ${ideas.length?`<div class="chips">${ideas.map(f=>`<button>${f}</button>`).join('')}</div>`:''}
-    <div class="table-scroll"><table class="sheet"><thead><tr><th></th><th>A</th><th>B</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><th>${i+1}</th><td class="lab">${esc(r[0])}</td>${r[1]===null?`<td class="fcell"><button data-f="B${i+1}"></button></td>`:i===0?`<td class="lab">${r[1]}</td>`:`<td><input id="cell-b${i+1}" aria-label="${esc(r[0])}, cell B${i+1}" inputmode="decimal" data-r="${i}" value="${r[1]}"></td>`}</tr>`).join('')}</tbody></table></div>${NOTE}`;
+    <div class="table-scroll"><table class="sheet"><thead><tr><th><span class="vh">Row</span></th><th>A</th><th>B</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><th>${i+1}</th><td class="lab">${esc(r[0])}</td>${r[1]===null?`<td class="fcell"><button data-f="B${i+1}"></button></td>`:i===0?`<td class="lab">${r[1]}</td>`:`<td><input id="cell-b${i+1}" aria-label="${esc(r[0])}, cell B${i+1}" inputmode="decimal" data-r="${i}" value="${r[1]}"></td>`}</tr>`).join('')}</tbody></table></div>${NOTE}`;
   const fx=$(box,'#fx');
   const paint=()=>{$$(box,'[data-f]').forEach(b=>{const c=b.dataset.f,r=res(c);b.textContent=r.v!==undefined?r.v.toLocaleString():r.err?'#ERROR':'';b.setAttribute('aria-label',`Cell ${c}${b.textContent?': '+b.textContent:', empty'}`);b.parentNode.classList.toggle('sel',c===sel);b.parentNode.classList.toggle('out',r.v!==undefined)});$(box,'.cellname').textContent=sel};
   const pick=c=>{sel=c;fx.value=F[c];paint()};

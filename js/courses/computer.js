@@ -22,7 +22,7 @@ TS.course({id:'computer',title:'How a Computer Works',color:'blue',mins:25,
    <tr><td><strong>Motherboard</strong></td><td>The main board that connects all the parts.</td><td>The kitchen itself</td></tr>
    <tr><td><strong>Power supply / battery</strong></td><td>Delivers electricity to everything.</td><td>The gas line to the stove</td></tr>
   </tbody></table></div>
-  <div class="compare"><div><h4>More RAM</h4><p>A bigger countertop. You can have more programs and browser tabs open without slowing down.</p></div><div><h4>More storage</h4><p>A bigger pantry. You can keep more photos, videos and documents.</p></div></div>
+  <div class="compare"><div><h3>More RAM</h3><p>A bigger countertop. You can have more programs and browser tabs open without slowing down.</p></div><div><h3>More storage</h3><p>A bigger pantry. You can keep more photos, videos and documents.</p></div></div>
   <p>Storage is measured in <strong>gigabytes (GB)</strong> and <strong>terabytes (TB)</strong>. One terabyte is about 1,000 gigabytes, which is enough for roughly 250,000 phone photos.</p>`},
  {t:'Software and the operating system',h:`
   <p><strong>Software</strong> is the set of instructions that tells hardware what to do. You can't touch software, but you use it every time you click something.</p>

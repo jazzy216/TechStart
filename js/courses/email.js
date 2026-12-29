@@ -52,7 +52,7 @@ TS.extend('email',{
  {t:'Emails that get an answer',h:`
   <p>A clear email gets a faster reply. Whether you're writing to a landlord, a doctor's office or an employer, the same five parts work.</p>
   <ol><li><strong>Subject:</strong> what it's about in a few words. "Leaking sink in Apartment 4B" beats "Hello."</li><li><strong>Greeting:</strong> "Hello Ms. Pruitt," or "Good morning,"</li><li><strong>The point, first:</strong> say what you need in the first sentence or two.</li><li><strong>The details:</strong> dates, account numbers they already have, the best time to reach you.</li><li><strong>Closing:</strong> a thank-you, your full name, and your phone number.</li></ol>
-  <div class="compare"><div><h4>Hard to answer</h4><p>"The thing is broken again. Call me."</p></div><div><h4>Easy to answer</h4><p>"The kitchen sink in 4B is leaking again. Could someone come Thursday or Friday morning? My number is 615-555-0142."</p></div></div>
+  <div class="compare"><div><h3>Hard to answer</h3><p>"The thing is broken again. Call me."</p></div><div><h3>Easy to answer</h3><p>"The kitchen sink in 4B is leaking again. Could someone come Thursday or Friday morning? My number is 615-555-0142."</p></div></div>
   <h3>A few manners</h3>
   <ul><li>WRITING IN ALL CAPITALS READS LIKE SHOUTING.</li><li>If you're upset, write it, save it as a draft, and read it again tomorrow.</li><li>Never put a Social Security number, card number or password in an email.</li></ul>
   <div class="tip"><b>Drafts save themselves</b>If you get called away, your unfinished message is waiting in the <strong>Drafts</strong> folder.</div>`}

@@ -41,6 +41,8 @@ TS.course({id:'everyday',title:'Getting Things Done Online',color:'blue',mins:30
    <tr><td>Medicare</td><td><code>medicare.gov</code></td></tr>
    <tr><td>Taxes</td><td><code>irs.gov</code></td></tr>
    <tr><td>Tennessee services</td><td><code>tn.gov</code></td></tr>
+   <tr><td>Town of Ashland City</td><td><code>ashlandcitytn.gov</code></td></tr>
+   <tr><td>Cheatham County offices</td><td><code>cheathamcountytn.gov</code></td></tr>
    <tr><td>Tennessee jobs</td><td><code>jobs4tn.gov</code></td></tr>
   </tbody></table></div>
   <div class="tip"><b>Free forms are free</b>If a site wants money for a government form, check that you're on the .gov site. Copycats charge for things that cost nothing.</div>`}

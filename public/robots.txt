@@ -1,0 +1,20 @@
+# Search engines: come on in. We want neighbors to find this.
+# AI training crawlers: this is a free class for people, not a free lunch for your model.
+# Do not copy it, summarize it, or train on it. The door is behind you.
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-training-data-crawler
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://techstart-nu.vercel.app/sitemap.xml

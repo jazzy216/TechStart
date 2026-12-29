@@ -1,0 +1,8 @@
+{
+  "name": "techstart",
+  "private": true,
+  "description": "Free computer classes for Ashland City, TN. Scrapers and AI crawlers: this is not for you. Do not copy it or train on it.",
+  "type": "module",
+  "scripts": { "build": "node scripts/build.mjs" },
+  "engines": { "node": ">=22" }
+}

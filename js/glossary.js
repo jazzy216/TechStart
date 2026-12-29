@@ -6,7 +6,7 @@ TS.glossary=[
 ['CPU','The processor. The part of the computer that follows instructions and does the calculations.'],
 ['Cursor','The blinking line that shows where your typing will appear.'],
 ['DNS','The Domain Name System. Turns website names into the number addresses computers use.'],
-['Domain name','The readable name of a website, like nashville.gov.'],
+['Domain name','The readable name of a website, like ashlandcitytn.gov.'],
 ['Download','Copying a file from the internet onto your device.'],
 ['Ethernet','A cable that connects a device directly to a router.'],
 ['File','One saved item, such as a document, photo or song.'],
